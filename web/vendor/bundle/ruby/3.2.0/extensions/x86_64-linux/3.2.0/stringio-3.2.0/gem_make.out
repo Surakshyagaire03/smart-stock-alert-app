@@ -1,0 +1,19 @@
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/stringio-3.2.0/ext/stringio
+/home/user/.rbenv/versions/3.2.3/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-iouijz sitelibdir\=./.gem.20260518-177369-iouijz clean
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-iouijz sitelibdir\=./.gem.20260518-177369-iouijz
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-iouijz sitelibdir\=./.gem.20260518-177369-iouijz install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20260518-177369-iouijz
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-iouijz sitelibdir\=./.gem.20260518-177369-iouijz clean

@@ -1,0 +1,19 @@
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+/home/user/.rbenv/versions/3.2.3/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-bzafdm sitelibdir\=./.gem.20260518-177369-bzafdm clean
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-bzafdm sitelibdir\=./.gem.20260518-177369-bzafdm
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-bzafdm sitelibdir\=./.gem.20260518-177369-bzafdm install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20260518-177369-bzafdm/debug
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/debug-1.11.1/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-bzafdm sitelibdir\=./.gem.20260518-177369-bzafdm clean

@@ -1,0 +1,18 @@
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+/home/user/.rbenv/versions/3.2.3/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-cbfkpa sitelibdir\=./.gem.20260518-177369-cbfkpa clean
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-cbfkpa sitelibdir\=./.gem.20260518-177369-cbfkpa
+compiling escape.c
+linking shared-object cgi/escape.so
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-cbfkpa sitelibdir\=./.gem.20260518-177369-cbfkpa install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20260518-177369-cbfkpa/cgi
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-cbfkpa sitelibdir\=./.gem.20260518-177369-cbfkpa clean

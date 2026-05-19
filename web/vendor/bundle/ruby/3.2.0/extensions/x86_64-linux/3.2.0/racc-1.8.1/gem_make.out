@@ -1,0 +1,18 @@
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+/home/user/.rbenv/versions/3.2.3/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-v2v5yf sitelibdir\=./.gem.20260518-177369-v2v5yf clean
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-v2v5yf sitelibdir\=./.gem.20260518-177369-v2v5yf
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-v2v5yf sitelibdir\=./.gem.20260518-177369-v2v5yf install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20260518-177369-v2v5yf/racc
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-v2v5yf sitelibdir\=./.gem.20260518-177369-v2v5yf clean

@@ -1,0 +1,18 @@
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+/home/user/.rbenv/versions/3.2.3/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-lv1g5x sitelibdir\=./.gem.20260518-177369-lv1g5x clean
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-lv1g5x sitelibdir\=./.gem.20260518-177369-lv1g5x
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.so
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-lv1g5x sitelibdir\=./.gem.20260518-177369-lv1g5x install
+/usr/bin/install -c -m 0755 cruby.so ./.gem.20260518-177369-lv1g5x/skiptrace/internal
+
+current directory: /home/user/smart-stock-alert-app/web/vendor/bundle/ruby/3.2.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20260518-177369-lv1g5x sitelibdir\=./.gem.20260518-177369-lv1g5x clean
